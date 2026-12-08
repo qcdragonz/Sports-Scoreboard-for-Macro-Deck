@@ -1,0 +1,17 @@
+<Project>
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>true</ImplicitUsings>
+        <AnalysisLevel>latest-recommended</AnalysisLevel>
+        <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+        <WarningsAsErrors>CS8602</WarningsAsErrors>
+        <!-- The Arch-packaged .NET SDK 10.0.114 does not install the Microsoft.AspNetCore.App
+             targeting pack, so restore reports NETSDK1226 before NuGet can download that pack. This
+             suppresses only the missing prune-data error; it changes no package version and no
+             published file. Remove it when building on a complete SDK installation. -->
+        <AllowMissingPrunePackageData>true</AllowMissingPrunePackageData>
+    </PropertyGroup>
+
+</Project>

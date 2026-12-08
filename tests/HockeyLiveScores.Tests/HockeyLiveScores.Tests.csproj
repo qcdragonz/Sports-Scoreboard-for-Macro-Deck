@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <!-- xUnit v3 test projects are executables so the Microsoft.Testing.Platform runner can launch
+             them directly. This project is still not packed or shipped. -->
+        <OutputType>Exe</OutputType>
+        <IsPackable>false</IsPackable>
+        <IsTestProject>true</IsTestProject>
+        <RootNamespace>HockeyLiveScores.Tests</RootNamespace>
+        <AssemblyName>HockeyLiveScores.Tests</AssemblyName>
+        <!-- Test names use the common Method_Scenario convention. CA1707 is a naming rule for public
+             API surface, so it is suppressed only in the test project, not in the plugin. -->
+        <NoWarn>$(NoWarn);CA1707</NoWarn>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="MacroDeck.Ui.Testing" />
+        <PackageReference Include="xunit.v3" />
+        <PackageReference Include="xunit.runner.visualstudio">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="../../src/HockeyLiveScores/HockeyLiveScores.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="Fixtures/**/*.json" CopyToOutputDirectory="PreserveNewest" />
+    </ItemGroup>
+
+</Project>

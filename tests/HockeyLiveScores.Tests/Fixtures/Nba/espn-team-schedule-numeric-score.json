@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "id": "numeric-score",
+      "date": "2026-12-06T18:00Z",
+      "competitions": [
+        {
+          "status": {
+            "period": 4,
+            "type": {
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "description": "Final"
+            }
+          },
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": 99,
+              "team": {
+                "abbreviation": "BOS"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": 101,
+              "team": {
+                "abbreviation": "NYK"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

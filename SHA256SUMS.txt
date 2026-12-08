@@ -1,0 +1,1 @@
+431d9b8cf10936c6dd12a0892cbacdd03f3631dbca9a8992f41d1fb5a42697a5  release/Sports-Scoreboard-0.1.0.macroDeckPlugin

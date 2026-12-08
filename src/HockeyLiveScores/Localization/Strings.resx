@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- The default-language file for the plugin. Every translation is checked against it and the
+       fallback chain ends here, so it is required even though v1 ships English only. Add a language by
+       adding Localization/Strings.<culture>.resx beside it (for example Strings.de.resx).
+       A dotted key becomes a nested class: Plugin.Name is Strings.Plugin.Name(). -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Plugin.Name" xml:space="preserve">
+    <value>Sports Scoreboard</value>
+  </data>
+  <data name="Plugin.Description" xml:space="preserve">
+    <value>Scores, schedules and game status</value>
+  </data>
+  <data name="Actions.FeaturedGame.Name" xml:space="preserve">
+    <value>Featured Game</value>
+  </data>
+  <data name="Actions.FeaturedGame.Description" xml:space="preserve">
+    <value>Shows the featured NHL game's state. Pressing it refreshes the scores.</value>
+  </data>
+  <data name="Actions.RefreshScores.Name" xml:space="preserve">
+    <value>Refresh Scores</value>
+  </data>
+  <data name="Actions.RefreshScores.Description" xml:space="preserve">
+    <value>Requests an immediate, coordinated NHL score refresh.</value>
+  </data>
+  <data name="States.Unconfigured" xml:space="preserve">
+    <value>Unconfigured</value>
+  </data>
+  <data name="States.Scheduled" xml:space="preserve">
+    <value>Scheduled</value>
+  </data>
+  <data name="States.Live" xml:space="preserve">
+    <value>Live</value>
+  </data>
+  <data name="States.Intermission" xml:space="preserve">
+    <value>Intermission</value>
+  </data>
+  <data name="States.Final" xml:space="preserve">
+    <value>Final</value>
+  </data>
+  <data name="States.Postponed" xml:space="preserve">
+    <value>Postponed</value>
+  </data>
+  <data name="States.Canceled" xml:space="preserve">
+    <value>Canceled</value>
+  </data>
+  <data name="States.NoGame" xml:space="preserve">
+    <value>No Game</value>
+  </data>
+  <data name="States.Unavailable" xml:space="preserve">
+    <value>Unavailable</value>
+  </data>
+  <data name="States.Unknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="Errors.NotConfigured" xml:space="preserve">
+    <value>Sports Scoreboard has no valid team or game configuration yet.</value>
+  </data>
+  <data name="Errors.NotConnected" xml:space="preserve">
+    <value>The NHL scores could not be refreshed right now.</value>
+  </data>
+  <data name="Errors.RefreshUnavailable" xml:space="preserve">
+    <value>No score snapshot is available to refresh yet.</value>
+  </data>
+  <data name="SportsCenter.Title" xml:space="preserve">
+    <value>Sports Center</value>
+  </data>
+  <data name="SportsCenter.ActionName" xml:space="preserve">
+    <value>Open Sports Center</value>
+  </data>
+  <data name="SportsCenter.ActionDescription" xml:space="preserve">
+    <value>Opens the expanded Sports Center for this scoreboard.</value>
+  </data>
+  <data name="SportsCenter.SportLabel" xml:space="preserve">
+    <value>Sport</value>
+  </data>
+  <data name="SportsCenter.TeamsLabel" xml:space="preserve">
+    <value>Teams</value>
+  </data>
+  <data name="SportsCenter.Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="SportsCenter.NoWidget" xml:space="preserve">
+    <value>The scoreboard widget could not be identified.</value>
+  </data>
+  <data name="SportsCenter.OpenFailed" xml:space="preserve">
+    <value>The Sports Center could not be opened on this client.</value>
+  </data>
+  <data name="SportsCenter.Nhl" xml:space="preserve">
+    <value>NHL</value>
+  </data>
+  <data name="SportsCenter.TeamFilter" xml:space="preserve">
+    <value>Team filter</value>
+  </data>
+  <data name="SportsCenter.Stale" xml:space="preserve">
+    <value>Stale data</value>
+  </data>
+  <data name="SportsCenter.CompetitionLabel" xml:space="preserve">
+    <value>Competition</value>
+  </data>
+  <data name="SportsCenter.DataSource" xml:space="preserve">
+    <value>Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0</value>
+  </data>
+  <data name="Widget.Name" xml:space="preserve">
+    <value>Sports Scoreboard</value>
+  </data>
+  <data name="Widget.Description" xml:space="preserve">
+    <value>Today's games with live scores, status and start times.</value>
+  </data>
+  <data name="Widget.ConfigHeading" xml:space="preserve">
+    <value>Scoreboard</value>
+  </data>
+  <data name="Widget.TeamsHeading" xml:space="preserve">
+    <value>Teams</value>
+  </data>
+  <data name="Widget.StatesHeading" xml:space="preserve">
+    <value>Game states</value>
+  </data>
+  <data name="Widget.InformationHeading" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="Widget.PresentationHeading" xml:space="preserve">
+    <value>Presentation</value>
+  </data>
+  <data name="Widget.Sport" xml:space="preserve">
+    <value>Sport</value>
+  </data>
+  <data name="Widget.SportDescription" xml:space="preserve">
+    <value>Choose the sport for this scoreboard.</value>
+  </data>
+  <data name="Widget.Competition" xml:space="preserve">
+    <value>Competition</value>
+  </data>
+  <data name="Widget.CompetitionDescription" xml:space="preserve">
+    <value>Choose a competition. Soccer data comes from OpenLigaDB under ODbL 1.0.</value>
+  </data>
+  <data name="Widget.Season" xml:space="preserve">
+    <value>Season</value>
+  </data>
+  <data name="Widget.SeasonDescription" xml:space="preserve">
+    <value>Season year used by the selected competition.</value>
+  </data>
+  <data name="Widget.CompetitionUnavailable" xml:space="preserve">
+    <value>Competition data is unavailable. Cached choices remain available.</value>
+  </data>
+  <data name="Widget.TeamScope" xml:space="preserve">
+    <value>Teams to show</value>
+  </data>
+  <data name="Widget.TeamScopeDescription" xml:space="preserve">
+    <value>Show every game or choose one or more teams.</value>
+  </data>
+  <data name="Widget.SelectedTeams" xml:space="preserve">
+    <value>Selected teams</value>
+  </data>
+  <data name="Widget.SelectedTeamsDescription" xml:space="preserve">
+    <value>Games involving any selected team are shown once.</value>
+  </data>
+  <data name="Widget.ShowLive" xml:space="preserve">
+    <value>Show live games</value>
+  </data>
+  <data name="Widget.ShowScheduled" xml:space="preserve">
+    <value>Show scheduled games</value>
+  </data>
+  <data name="Widget.ShowFinal" xml:space="preserve">
+    <value>Show final games</value>
+  </data>
+  <data name="Widget.TeamDisplay" xml:space="preserve">
+    <value>Team labels</value>
+  </data>
+  <data name="Widget.TeamAbbreviations" xml:space="preserve">
+    <value>Abbreviations</value>
+  </data>
+  <data name="Widget.TeamNames" xml:space="preserve">
+    <value>Full names</value>
+  </data>
+  <data name="Widget.ShowScores" xml:space="preserve">
+    <value>Show scores</value>
+  </data>
+  <data name="Widget.ShowStatus" xml:space="preserve">
+    <value>Show status</value>
+  </data>
+  <data name="Widget.ShowPeriodClock" xml:space="preserve">
+    <value>Show period and clock</value>
+  </data>
+  <data name="Widget.ShowStartTime" xml:space="preserve">
+    <value>Show scheduled start time</value>
+  </data>
+  <data name="Widget.ShowFinalDetail" xml:space="preserve">
+    <value>Show final detail</value>
+  </data>
+  <data name="Widget.DisplayMode" xml:space="preserve">
+    <value>Display mode</value>
+  </data>
+  <data name="Widget.DisplayAuto" xml:space="preserve">
+    <value>Automatic</value>
+  </data>
+  <data name="Widget.DisplayCompact" xml:space="preserve">
+    <value>Compact</value>
+  </data>
+  <data name="Widget.DisplayDetailed" xml:space="preserve">
+    <value>Detailed</value>
+  </data>
+  <data name="Widget.NoTeams" xml:space="preserve">
+    <value>Select at least one team.</value>
+  </data>
+  <data name="Widget.NoStates" xml:space="preserve">
+    <value>No game states selected.</value>
+  </data>
+  <data name="Widget.NoMatchingGames" xml:space="preserve">
+    <value>No games match these filters.</value>
+  </data>
+  <data name="Widget.TeamFilter" xml:space="preserve">
+    <value>Show games for</value>
+  </data>
+  <data name="Widget.TeamFilterDescription" xml:space="preserve">
+    <value>Choose one team, or keep all of today's games.</value>
+  </data>
+  <data name="Widget.AllGames" xml:space="preserve">
+    <value>All games</value>
+  </data>
+  <data name="Widget.Loading" xml:space="preserve">
+    <value>Loading scores…</value>
+  </data>
+  <data name="Widget.NoGames" xml:space="preserve">
+    <value>No games today.</value>
+  </data>
+  <data name="Widget.Unavailable" xml:space="preserve">
+    <value>Scores unavailable.</value>
+  </data>
+  <data name="Config.EntryTitle" xml:space="preserve">
+    <value>Sports Scoreboard</value>
+  </data>
+  <data name="Config.StepTitle" xml:space="preserve">
+    <value>Choose the featured game</value>
+  </data>
+  <data name="Config.StepDescription" xml:space="preserve">
+    <value>Follow one NHL team, or pin a specific game by its ten-digit game ID.</value>
+  </data>
+  <data name="Config.GameIdInstruction" xml:space="preserve">
+    <value>To find a game ID, open the game on NHL.com and read the ten-digit number in the page address, for example 2026020471.</value>
+  </data>
+  <data name="Config.ModeLabel" xml:space="preserve">
+    <value>Selection mode</value>
+  </data>
+  <data name="Config.ModeDescription" xml:space="preserve">
+    <value>Choose whether to follow a team or pin one specific game.</value>
+  </data>
+  <data name="Config.ModeFavoriteTeam" xml:space="preserve">
+    <value>Favorite team</value>
+  </data>
+  <data name="Config.ModePinnedGame" xml:space="preserve">
+    <value>Specific game</value>
+  </data>
+  <data name="Config.TeamLabel" xml:space="preserve">
+    <value>Favorite team</value>
+  </data>
+  <data name="Config.TeamDescription" xml:space="preserve">
+    <value>The plugin shows this team's live, upcoming or most recent game.</value>
+  </data>
+  <data name="Config.GameIdLabel" xml:space="preserve">
+    <value>NHL game ID</value>
+  </data>
+  <data name="Config.GameIdDescription" xml:space="preserve">
+    <value>Enter the ten-digit game ID from the NHL game page address.</value>
+  </data>
+  <data name="Config.GameIdPlaceholder" xml:space="preserve">
+    <value>2026020471</value>
+  </data>
+  <data name="Config.Errors.NoConfiguration" xml:space="preserve">
+    <value>No Sports Scoreboard configuration has been saved yet.</value>
+  </data>
+  <data name="Config.Errors.MissingMode" xml:space="preserve">
+    <value>Choose a selection mode.</value>
+  </data>
+  <data name="Config.Errors.UnknownMode" xml:space="preserve">
+    <value>That selection mode is not supported. Choose Favorite team or Specific game.</value>
+  </data>
+  <data name="Config.Errors.MissingTeam" xml:space="preserve">
+    <value>Choose a favorite team.</value>
+  </data>
+  <data name="Config.Errors.InvalidTeam" xml:space="preserve">
+    <value>That team is not a current NHL team. Choose a team from the list.</value>
+  </data>
+  <data name="Config.Errors.MissingGameId" xml:space="preserve">
+    <value>Enter a game ID.</value>
+  </data>
+  <data name="Config.Errors.InvalidGameId" xml:space="preserve">
+    <value>A game ID must contain exactly ten digits, for example 2026020471.</value>
+  </data>
+  <data name="Config.Errors.UnsupportedVersion" xml:space="preserve">
+    <value>The saved configuration version is not supported. Save the configuration again.</value>
+  </data>
+  <data name="Config.Errors.Corrupt" xml:space="preserve">
+    <value>The saved configuration could not be read. Save the configuration again.</value>
+  </data>
+  <data name="Config.Errors.UnknownStep" xml:space="preserve">
+    <value>This configuration step is no longer valid. Close and reopen the setup flow.</value>
+  </data>
+  <data name="GameCenter.Title" xml:space="preserve">
+    <value>Game Center</value>
+  </data>
+  <data name="GameCenter.Back" xml:space="preserve">
+    <value>Back to games</value>
+  </data>
+  <data name="GameCenter.Timeline" xml:space="preserve">
+    <value>Scoring timeline</value>
+  </data>
+  <data name="GameCenter.Stats" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+  <data name="GameCenter.Notes" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="GameCenter.Loading" xml:space="preserve">
+    <value>Loading game details…</value>
+  </data>
+  <data name="GameCenter.Unavailable" xml:space="preserve">
+    <value>Game details unavailable.</value>
+  </data>
+  <data name="GameCenter.NoEvents" xml:space="preserve">
+    <value>Scoring details will appear when the game starts.</value>
+  </data>
+  <data name="GameCenter.NoStats" xml:space="preserve">
+    <value>No additional statistics available.</value>
+  </data>
+  <data name="GameCenter.New" xml:space="preserve">
+    <value>NEW</value>
+  </data>
+  <data name="GameCenter.EventGoal" xml:space="preserve">
+    <value>GOAL</value>
+  </data>
+  <data name="GameCenter.EventPenalty" xml:space="preserve">
+    <value>PENALTY</value>
+  </data>
+  <data name="GameCenter.EventCard" xml:space="preserve">
+    <value>CARD</value>
+  </data>
+  <data name="GameCenter.EventSubstitution" xml:space="preserve">
+    <value>SUBSTITUTION</value>
+  </data>
+  <data name="GameCenter.EventScore" xml:space="preserve">
+    <value>SCORE</value>
+  </data>
+  <data name="GameCenter.Scorer" xml:space="preserve">
+    <value>Scorer</value>
+  </data>
+  <data name="GameCenter.PrimaryAssist" xml:space="preserve">
+    <value>Assist</value>
+  </data>
+  <data name="GameCenter.SecondaryAssist" xml:space="preserve">
+    <value>Assist</value>
+  </data>
+  <data name="GameCenter.ScoreAfter" xml:space="preserve">
+    <value>Score</value>
+  </data>
+  <data name="GameCenter.Older" xml:space="preserve">
+    <value>Older</value>
+  </data>
+  <data name="GameCenter.Newer" xml:space="preserve">
+    <value>Newer</value>
+  </data>
+  <data name="GameCenter.Latest" xml:space="preserve">
+    <value>Latest</value>
+  </data>
+  <data name="Widget.GameCenterHeading" xml:space="preserve">
+    <value>Game Center</value>
+  </data>
+  <data name="Widget.GameCenterPreset" xml:space="preserve">
+    <value>Game Center presentation</value>
+  </data>
+  <data name="Widget.GameCenterPresetDescription" xml:space="preserve">
+    <value>Choose how much space Game Center uses. Auto follows the available screen size.</value>
+  </data>
+  <data name="Widget.GameCenterAuto" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="Widget.GameCenterCompact" xml:space="preserve">
+    <value>Compact</value>
+  </data>
+  <data name="Widget.GameCenterComfortable" xml:space="preserve">
+    <value>Comfortable</value>
+  </data>
+  <data name="Widget.TeamScheduleHeading" xml:space="preserve">
+    <value>Team schedule</value>
+  </data>
+  <data name="Widget.LiveNow" xml:space="preserve">
+    <value>Live now</value>
+  </data>
+  <data name="Widget.RecentResults" xml:space="preserve">
+    <value>Recent results</value>
+  </data>
+  <data name="Widget.UpcomingGames" xml:space="preserve">
+    <value>Upcoming games</value>
+  </data>
+  <data name="Widget.NoLiveGame" xml:space="preserve">
+    <value>No game in progress.</value>
+  </data>
+  <data name="Widget.NoRecentResults" xml:space="preserve">
+    <value>No recent completed games.</value>
+  </data>
+  <data name="Widget.NoUpcomingGames" xml:space="preserve">
+    <value>No upcoming games listed.</value>
+  </data>
+  <data name="Widget.TeamScheduleLoading" xml:space="preserve">
+    <value>Loading team schedule…</value>
+  </data>
+  <data name="Widget.TeamScheduleUnavailable" xml:space="preserve">
+    <value>Team schedule unavailable.</value>
+  </data>
+  <data name="Widget.TeamScheduleStale" xml:space="preserve">
+    <value>Showing the last confirmed schedule.</value>
+  </data>
+  <data name="Widget.TeamScheduleEmptyCoverage" xml:space="preserve">
+    <value>The provider has no schedule games for this team right now.</value>
+  </data>
+  <data name="Widget.TeamScheduleTitle" xml:space="preserve">
+    <value>{0} schedule</value>
+  </data>
+  <data name="Widget.TeamScheduleStaleNote" xml:space="preserve">
+    <value>Some games may be out of date.</value>
+  </data>
+  <data name="Source.Title" xml:space="preserve">
+    <value>Data source</value>
+  </data>
+  <data name="Source.Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Source.Endpoint" xml:space="preserve">
+    <value>Endpoint</value>
+  </data>
+  <data name="Source.StatusLoading" xml:space="preserve">
+    <value>Loading data</value>
+  </data>
+  <data name="Source.StatusOk" xml:space="preserve">
+    <value>Current data</value>
+  </data>
+  <data name="Source.StatusLive" xml:space="preserve">
+    <value>Live data</value>
+  </data>
+  <data name="Source.StatusStale" xml:space="preserve">
+    <value>Cached data</value>
+  </data>
+  <data name="Source.StatusUnavailable" xml:space="preserve">
+    <value>Temporarily unavailable</value>
+  </data>
+  <data name="Source.LastRefresh" xml:space="preserve">
+    <value>{0} · Last refresh {1}</value>
+  </data>
+  <data name="Source.NoEndorsement" xml:space="preserve">
+    <value>This plugin is not endorsed or sponsored by any league or data provider.</value>
+  </data>
+</root>

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schemas.macro-deck.app/plugin-manifest-v1.schema.json",
+  "manifestVersion": 1,
+  "id": "com.example.hockey-live-scores",
+  "name": "Sports Scoreboard",
+  "version": "0.1.0",
+  "description": "Scores, schedules and game status",
+  "icon": "Assets/icon.svg",
+  "entrypoints": {
+    "linux-x64": {
+      "executable": "runtimes/linux-x64/HockeyLiveScores.dll",
+      "runtime": {
+        "kind": "FrameworkDependent",
+        "dotnetVersion": "10.0"
+      }
+    },
+    "arch-x64": {
+      "executable": "runtimes/arch-x64/HockeyLiveScores.dll",
+      "runtime": {
+        "kind": "FrameworkDependent",
+        "dotnetVersion": "10.0"
+      }
+    }
+  },
+  "license": "MIT",
+  "compatibility": {
+    "macroDeck": ">=3.0.0-0"
+  }
+}

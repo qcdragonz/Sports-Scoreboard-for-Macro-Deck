@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/solution/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="README.md" />
+    <File Path="LICENSE" />
+    <File Path="THIRD-PARTY-NOTICES.md" />
+    <File Path="LICENSES/Apache-2.0.txt" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/HockeyLiveScores/HockeyLiveScores.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HockeyLiveScores.Tests/HockeyLiveScores.Tests.csproj" />
+  </Folder>
+</Solution>

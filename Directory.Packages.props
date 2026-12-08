@@ -1,0 +1,26 @@
+<Project>
+
+    <PropertyGroup>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+        <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+        <!-- Pinned deliberately: Phase 1 is validated against the stable Macro Deck 3.1.0 SDK.
+             Do not replace this with a floating version. -->
+        <MacroDeckSdkVersion>3.1.0</MacroDeckSdkVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageVersion Include="MacroDeck.Localization" Version="$(MacroDeckSdkVersion)" />
+        <PackageVersion Include="MacroDeck.Plugin.Analyzers" Version="$(MacroDeckSdkVersion)" />
+        <PackageVersion Include="MacroDeck.Plugin.Hosting" Version="$(MacroDeckSdkVersion)" />
+        <PackageVersion Include="MacroDeck.Plugin.Serilog" Version="$(MacroDeckSdkVersion)" />
+        <PackageVersion Include="MacroDeck.Sdk" Version="$(MacroDeckSdkVersion)" />
+        <PackageVersion Include="MacroDeck.Ui" Version="$(MacroDeckSdkVersion)" />
+        <PackageVersion Include="MacroDeck.Ui.Testing" Version="$(MacroDeckSdkVersion)" />
+        <!-- Test-only packages. These are not referenced by the plugin project and never ship in the
+             packed plugin artifact. xUnit v3 uses Microsoft.Testing.Platform; global.json opts
+             dotnet test into the matching runner on the .NET 10 SDK. -->
+        <PackageVersion Include="xunit.v3" Version="4.0.4" />
+        <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
+    </ItemGroup>
+
+</Project>

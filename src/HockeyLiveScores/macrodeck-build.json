@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "include": [
+    "Assets/SportIcons"
+  ],
+  "targets": {
+    "linux-x64": {
+      "executable": "dotnet",
+      "arguments": [
+        "publish",
+        "HockeyLiveScores.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "linux-x64",
+        "--self-contained",
+        "false",
+        "-p:UseAppHost=false",
+        "-o",
+        "bin/publish/linux-x64"
+      ],
+      "output": "bin/publish/linux-x64"
+    },
+    "arch-x64": {
+      "executable": "dotnet",
+      "arguments": [
+        "publish",
+        "HockeyLiveScores.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "linux-x64",
+        "--self-contained",
+        "false",
+        "-p:UseAppHost=false",
+        "-o",
+        "bin/publish/arch-x64"
+      ],
+      "output": "bin/publish/arch-x64"
+    }
+  }
+}

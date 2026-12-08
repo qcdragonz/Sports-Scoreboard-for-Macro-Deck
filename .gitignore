@@ -1,0 +1,69 @@
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# .NET build intermediates and test output
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+coverage/
+coverage*.xml
+coverage*.json
+*.trx
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Debug symbols (the shipped package is not rebuilt from loose PDBs)
+*.pdb
+*.mdb
+
+# Local/private configuration, credentials and tokens
+.env
+.env.*
+*.local.json
+**/Properties/launchSettings.json
+secrets.json
+credentials.json
+auth.json
+.gh-token
+token.txt
+*.pfx
+*.p12
+*.snk
+*.key
+*.pem
+
+# Logs, temporary files and local caches
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+tmp/
+.cache/
+
+# Private backups and unrelated archives
+backups/
+backup/
+*.7z
+*.rar
+
+# NuGet restore cache
+packages/
+.nuget/

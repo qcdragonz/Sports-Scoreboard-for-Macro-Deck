@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "id": "live-bos-nyk",
+      "date": "2026-12-06T19:00Z",
+      "name": "New York Knicks at Boston Celtics",
+      "shortName": "NYK @ BOS",
+      "competitions": [
+        {
+          "id": "live-bos-nyk",
+          "date": "2026-12-06T19:00Z",
+          "status": {
+            "clock": 420.0,
+            "displayClock": "7:00",
+            "period": 3,
+            "type": {
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
+              "state": "in",
+              "completed": false,
+              "description": "In Progress",
+              "detail": "7:00 - 3rd Quarter",
+              "shortDetail": "7:00 - 3rd"
+            }
+          },
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": {
+                "value": 74.0,
+                "displayValue": "74"
+              },
+              "team": {
+                "id": "2",
+                "abbreviation": "BOS",
+                "displayName": "Boston Celtics",
+                "shortDisplayName": "Celtics"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": {
+                "value": 78.0,
+                "displayValue": "78"
+              },
+              "team": {
+                "id": "18",
+                "abbreviation": "NY",
+                "displayName": "New York Knicks",
+                "shortDisplayName": "Knicks"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
