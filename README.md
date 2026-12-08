@@ -10,18 +10,20 @@ inning/minute, score after each event, live refresh, deduplication and paging. T
 type id are unchanged, so existing saved widgets keep working. The artifact declares `linux-x64` and
 `arch-x64` (staged from one `linux-x64` publish) and is installed and healthy in the active Macro Deck
 3.0.4 installation for owner testing. NFL remains intentionally unimplemented. The artifact is
-unsigned; this is a local release candidate awaiting owner approval, not a Store release.**
+unsigned and is distributed through the public source repository, not as a signed Store package.**
 
-**Current release status: Phase 18.4 local release candidate, installed for owner testing. It is not
-publicly released, signed, Store-approved or announced. The GitHub repository exists but has not yet
-been populated; publication is awaiting the owner's review and approval.**
+**Current release status: Phase 18.4 community release, installed for owner testing. The GitHub
+repository is public and contains the source code, documentation, screenshots and installable package
+at `release/Sports-Scoreboard-0.1.0.macroDeckPlugin`. No formal GitHub Release or version tag has been
+created. The plugin has not been submitted to or approved by the Macro Deck Store, and no Discord
+announcement has been made. The package remains unsigned.**
 
 **Creator:** QcDragonz  
 **GitHub:** https://github.com/qcdragonz  
 **Discord:** QcDragonz
 
 The packaged artifact is unsigned and installs through Macro Deck's normal local-install confirmation.
-Signing is not required for private use. The installable asset in this repository is
+Signing is not required for local installation. The installable asset in this repository is
 `release/Sports-Scoreboard-0.1.0.macroDeckPlugin`. The unsigned warning is expected and the plugin stays marked
 unverified. See [Installing the packaged artifact](#installing-the-packaged-artifact).
 
@@ -55,9 +57,10 @@ unverified. See [Installing the packaged artifact](#installing-the-packaged-arti
 | Languages | English (`en`) |
 
 Creator identity is QcDragonz (GitHub profile: https://github.com/qcdragonz; Discord: QcDragonz). The
-GitHub repository has not yet been populated or published. The artifact is an unsigned local release
-candidate awaiting owner approval; no Store publisher registration is claimed. See
-[Provisional metadata and publication blockers](#provisional-metadata-and-publication-blockers).
+source repository is public and contains the source, documentation, screenshots and installable
+package. The package is unsigned and no Store publisher registration is claimed; no formal GitHub
+Release or version tag has been created. See
+[Provisional metadata and Store publication blockers](#provisional-metadata-and-store-publication-blockers).
 
 ## Screenshots
 
@@ -1452,8 +1455,9 @@ currently available, so no logo files or URLs are included.
 
 ## Phase 18.4 sport branding and source transparency
 
-Recorded on 2026-12-07. Local release candidate installed into the active Macro Deck 3.0.4 installation
-for owner testing; not publicly released, signed or Store-approved.
+Recorded on 2026-12-07. The release candidate was installed into the active Macro Deck 3.0.4
+installation for owner testing. The source repository is now public; the package remains unsigned and
+has not been submitted to or approved by the Macro Deck Store.
 
 ### Changes
 
@@ -1608,8 +1612,9 @@ The **Sports Center** modal name is unchanged.
 
 ### Publisher, repository and signing
 
-The creator is QcDragonz; the GitHub repository has not yet been populated or published, so `publisher`
-and `repository` remain absent from the local-candidate manifest. The official Macro Deck documentation states that
+The creator is QcDragonz. The source repository is public, but the manifest does not declare a
+`repository`, and no formal GitHub Release has been created; `publisher` and `repository` therefore
+remain absent from the release manifest. The official Macro Deck documentation states that
 Store artifacts are signed server-side by the Creator Portal and that plugin authors never hold a
 signing key. `macrodeck-plugin sign` is for packages distributed outside the Store and requires a
 Creator Portal-issued certificate and private key, which this project does not have. The artifact
@@ -1776,17 +1781,19 @@ Recorded earlier during Phase 2 with the same SDK and CLI, for reference.
 | Project conformance | Passed; 24 passed, 0 failed, 26 skipped |
 | Published-DLL conformance | Passed; 24 passed, 0 failed, 26 skipped |
 
-## Provisional metadata and publication blockers
+## Provisional metadata and Store publication blockers
 
-The current identity is intentionally local-only and must not be published as-is.
+The current identity is suitable for community distribution from this repository but must not be
+submitted to the Macro Deck Store as-is.
 
 - **Plugin id:** `com.example.hockey-live-scores` uses the reserved `example.com` namespace. Replace it
-  with a reverse-domain id you control before public distribution.
+  with a reverse-domain id you control before any Store submission.
 - **Publisher:** the creator identity is QcDragonz. No Creator Portal publisher registration is
   claimed. For Store publication, `publisher.name` would need to match the registered Creator Portal
   owner.
-- **Repository:** the creator GitHub profile is https://github.com/qcdragonz. The repository has not yet
-  been populated or published; the repository URL is not yet declared in the manifest.
+- **Repository:** the source repository is public at
+  https://github.com/qcdragonz/Sports-Scoreboard-for-Macro-Deck. The manifest does not yet declare that
+  URL, and no formal GitHub Release or version tag has been created.
 - **Icon:** `Assets/icon.svg` is a provisional puck icon, not final plugin branding.
 - **Version:** `0.1.0` is a provisional scaffold version.
 - **Publication validation:** `macrodeck-plugin validate --level Publication` currently reports exactly
@@ -1797,10 +1804,11 @@ Creator Portal, and plugin authors never hold a signing key. `macrodeck-plugin s
 distributed outside the Store and requires a Creator Portal-issued certificate and private key, neither
 of which exists for this project. The artifact therefore remains unsigned and no signature is claimed.
 
-Before any public distribution, also re-check the current Macro Deck Creator Guidelines, the blocked
+Before any Store submission, also re-check the current Macro Deck Creator Guidelines, the blocked
 package policy, the minimum SDK version, the allowed Macro Deck package list, signing requirements, and
-per-platform conformance reports. No publisher was registered, no GitHub repository was created, no
-workflow or release was configured, and nothing was signed or uploaded.
+per-platform conformance reports. No publisher was registered, no formal GitHub Release or version tag
+has been created, no release automation was configured, and nothing was signed. The public source
+repository contains the package, but no package was published as a formal release asset.
 
 ## Remaining limitations
 
@@ -1872,8 +1880,8 @@ workflow or release was configured, and nothing was signed or uploaded.
 - CLI artifact conformance was blocked in earlier phases by the host `arch-x64` versus manifest
   `linux-x64` mismatch. Phase 13 resolved it with a dual-RID artifact; conformance now passes with
   38 passed, 0 failed and 12 skipped.
-- This is a local release candidate awaiting owner approval. It is not publicly released, signed or
-  Store-approved, and the GitHub repository has not yet been published.
+- This is a community release published in the public source repository. The package is not signed or
+  Store-approved, and no formal GitHub Release or version tag has been created.
 
 ## Scope guardrails
 
@@ -1896,7 +1904,8 @@ Phase 12 deliberately does **not** contain:
   Phase 1 build settings;
 - any installation into the active Macro Deck profile or changes to unrelated profiles/databases.
 
-Store readiness and public distribution are not claimed. Phase 13 requires explicit approval.
+Store readiness and Store distribution are not claimed. The source repository is public, but no formal
+GitHub Release, version tag or Store submission has been created.
 
 ## License
 

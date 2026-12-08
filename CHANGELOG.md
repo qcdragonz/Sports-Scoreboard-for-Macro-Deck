@@ -2,7 +2,8 @@
 
 ## 0.1.0-phase18.4 — 2026-12-07
 
-Local release candidate awaiting owner approval. Not publicly released, signed or Store-approved.
+Published in the public source repository. No formal GitHub Release or version tag has been created;
+not signed, Store-submitted, Store-approved or announced on Discord.
 
 ### Supported product
 

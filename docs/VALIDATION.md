@@ -1,6 +1,6 @@
 # Validation results
 
-Phase 18.4 local release candidate, 2026-12-07. Awaiting owner approval.
+Phase 18.4 release validation, 2026-12-07. The package is published in the public source repository.
 
 These are the final Phase 18.4 results recorded before the documentation-only cleanup. The cleanup did
 not rebuild the plugin, rerun the binary or change the installed package.

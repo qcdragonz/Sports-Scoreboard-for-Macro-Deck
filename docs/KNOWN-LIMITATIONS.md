@@ -7,5 +7,5 @@
 - Source information is shown in Sports Center and Game Center, not directly on a deck tile.
 - The source view uses only state already held by the provider snapshot; it does not poll or invent a
   refresh time.
-- The package is unsigned and is intended for private/local installation.
+- The package is unsigned and installs locally; it is not distributed through the Macro Deck Store.
 - No guarantee of compatibility with future Macro Deck versions.

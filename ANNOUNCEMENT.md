@@ -1,7 +1,7 @@
 # Sports Scoreboard — a free community Christmas gift
 
-**Draft — do not post until the owner approves the release. The GitHub repository has not yet been
-published.**
+**Draft — do not post yet. The source repository is public, but no formal GitHub Release, version tag
+or Discord announcement has been made.**
 
 By **QcDragonz** · GitHub: https://github.com/qcdragonz · Discord: QcDragonz
 

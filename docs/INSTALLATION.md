@@ -1,7 +1,8 @@
 # Installation
 
-Creator: QcDragonz · https://github.com/qcdragonz · Discord: QcDragonz. This is a local release
-candidate awaiting owner approval; the GitHub repository has not yet been published.
+Creator: QcDragonz · https://github.com/qcdragonz · Discord: QcDragonz. This is a community release
+distributed through the public source repository. The package is unsigned; no formal GitHub Release
+has been created and no Macro Deck Store submission has been made.
 
 1. Open Macro Deck 3.
 2. Go to **Plugins** and choose the local install action.
