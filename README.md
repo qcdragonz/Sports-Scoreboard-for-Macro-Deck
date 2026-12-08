@@ -64,15 +64,55 @@ Release or version tag has been created. See
 
 ## Screenshots
 
-- `screenshots/deck.png` — sanitized deck view (personal weather location and device name removed)
-- `screenshots/team-tile.png` — current single-team tile
-- `screenshots/team-tile-layouts.png` — all six current layouts: 1×1, 1×2, 2×1, 2×2, 3×1 and 3×2
-- `screenshots/team-tile-1x1-1x2.png` — 1×1 and full 1×2 layouts
-- `screenshots/team-tile-2x1-before-after.png` — latest 2×1 typography comparison
-- `screenshots/team-tile-2x1-3x1.png` — current 2×1 and 3×1 native renders
-- `screenshots/sport-icons-contact-sheet.png` — current five-symbol set
-- `screenshots/sports-center.png`, `screenshots/game-center.png` — Sports Center and Game Center
-- `screenshots/source-panel-nhl.png`, `screenshots/source-panel-nba.png`, `screenshots/source-panel-soccer.png` — source panels
+The refreshed gallery reflects the Phase 18.4 build and documents the same plugin in both clients.
+Every screenshot is labelled with one of three provenances:
+
+- **Macro Deck Android App — Fire HD 10** — device captures from the Companion app.
+- **Macro Deck Web Client — Browser** — captured in a browser against the local Web Client. The Web
+  Client renders the Sports Center, Game Center and source panels as floating modals over the deck;
+  the Android app uses full-screen dialogs.
+- **Native Macro Deck Renderer — Static Preview Fixture** — rendered read-only from the shipped 0.1.0
+  package to show responsive layouts. These are not screenshots of either client.
+
+Android app captures:
+
+- `screenshots/android-deck.png` — sanitized deck crop (personal weather location and device name
+  removed); live WSH–VAN and completed NHL finals
+- `screenshots/android-team-tile.png` — single-team 3×1 tile
+- `screenshots/android-sports-center.png` — Sports Center, NHL finals only
+- `screenshots/android-game-center-nhl.png` — NHL Game Center, New Jersey at NY Rangers, 9–2
+- `screenshots/android-game-center-nba.png` — NBA Game Center, Miami at Indiana
+- `screenshots/android-source-panel-nhl.png`, `screenshots/android-source-panel-nba.png`,
+  `screenshots/android-source-panel-soccer.png` — provider source panels and attribution
+
+Web Client captures:
+
+- `screenshots/web-client-deck.png` — Sports Scoreboard area of the deck (personal weather and device
+  tiles cropped out)
+- `screenshots/web-client-team-tile.png` — single-team 3×1 tile as rendered by the Web Client
+- `screenshots/web-client-sports-center.png` — Sports Center, NHL finals only, floating dialog
+- `screenshots/web-client-game-center-nhl.png` — NHL Game Center, New Jersey at NY Rangers
+- `screenshots/web-client-game-center-nba.png` — NBA Game Center, Miami at Indiana
+- `screenshots/web-client-source-nhl.png`, `screenshots/web-client-source-nba.png`,
+  `screenshots/web-client-source-soccer.png` — the same provider panels in the Web Client
+
+Native renderer and artwork:
+
+- `screenshots/renderer-layouts-all-six.png` — all six layouts: 1×1, 1×2, 2×1, 2×2, 3×1 and 3×2
+- `screenshots/renderer-layouts-1x1-1x2.png`, `screenshots/renderer-layouts-2x1-3x1.png` — layout
+  detail
+- `screenshots/renderer-team-tile-2x1.png`, `screenshots/renderer-team-tile-3x1.png` — individual
+  current layouts
+- `screenshots/sport-icons-contact-sheet.png` — the five original symbols
+- `screenshots/gallery-contact-sheet.png` — the full gallery in five sections, with Android/Web
+  side-by-side comparisons
+
+The Android deck, Sports Center, Game Centers and source panels are real captures from the running
+Phase 18.4 build. The Web Client captures show the same profile and provider data in the browser. The
+web profile contains only the 3×1 single-team layout; the other single-team sizes exist in the native
+renderer only. The renderer images use the saved preview fixture and are layout demonstrations, not
+live-data claims. Soccer had no fixtures on the capture date and MLB is in its off-season, so no
+populated MLB or Soccer game screenshot is presented.
 
 Historical phase sections below refer to development evidence under `artifacts/` in the original working
 copy. That evidence is not part of this handoff repository. The only installable release asset here is

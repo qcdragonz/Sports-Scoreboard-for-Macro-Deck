@@ -46,15 +46,55 @@ On 2026-12-07:
 
 ## Screenshot evidence
 
-- `screenshots/team-tile-layouts.png` — all six layouts at the current settings.
-- `screenshots/team-tile-1x1-1x2.png` — 1×1 and full 1×2.
-- `screenshots/team-tile-2x1-before-after.png` — latest 2×1 typography comparison.
-- `screenshots/team-tile-2x1-3x1.png` — current 2×1 and 3×1.
+The gallery was refreshed on 2026-12-07 from the installed Phase 18.4 build, the local Web Client and
+the shipped preview fixture. Each image is labelled **Macro Deck Android App — Fire HD 10**, **Macro
+Deck Web Client — Browser** or **Native Macro Deck Renderer — Static Preview Fixture**. Android and
+Web Client images are never substituted for one another.
+
+Android app captures:
+
+- `screenshots/android-deck.png` — sanitized deck crop; live and final NHL games from real provider
+  data.
+- `screenshots/android-team-tile.png` — single-team 3×1 tile.
+- `screenshots/android-sports-center.png` — NHL finals-only view with real completed games.
+- `screenshots/android-game-center-nhl.png` — NHL Game Center; New Jersey at NY Rangers, Final, 9–2,
+  with goals, assists, penalties, periods and timestamps.
+- `screenshots/android-game-center-nba.png` — NBA Game Center; Miami at Indiana, Final, with a
+  populated scoring timeline and quarter information.
+- `screenshots/android-source-panel-nhl.png`, `screenshots/android-source-panel-nba.png` and
+  `screenshots/android-source-panel-soccer.png` — real provider panels with endpoints, refresh state,
+  disclosures and ODbL attribution.
+
+Web Client captures, in a browser against the local Web Client:
+
+- `screenshots/web-client-deck.png` — the Sports Scoreboard area of the deck; personal weather and
+  device tiles are cropped out.
+- `screenshots/web-client-team-tile.png` — single-team 3×1 tile as rendered by the Web Client.
+- `screenshots/web-client-sports-center.png` — NHL finals-only Sports Center, shown as a floating
+  modal over the deck.
+- `screenshots/web-client-game-center-nhl.png` — NHL Game Center; New Jersey at NY Rangers, with the
+  same goals and penalty as the Android capture.
+- `screenshots/web-client-game-center-nba.png` — NBA Game Center; Miami at Indiana, with the same
+  scoring timeline as the Android capture.
+- `screenshots/web-client-source-nhl.png`, `screenshots/web-client-source-nba.png` and
+  `screenshots/web-client-source-soccer.png` — the same provider panels in the Web Client.
+
+Native renderer and artwork:
+
+- `screenshots/renderer-layouts-all-six.png` — all six layouts at the current settings.
+- `screenshots/renderer-layouts-1x1-1x2.png` — 1×1 and full 1×2.
+- `screenshots/renderer-layouts-2x1-3x1.png` — current 2×1 and 3×1.
+- `screenshots/renderer-team-tile-2x1.png`, `screenshots/renderer-team-tile-3x1.png` — individual
+  current layouts.
 - `screenshots/sport-icons-contact-sheet.png` — current five-symbol set.
-- `screenshots/deck.png` and `screenshots/team-tile.png` — sanitized deck and tile views.
-- `screenshots/sports-center.png`, `screenshots/game-center.png` and the three source panels — current
-  dialog views. The Game Center header symbol was refreshed to the current black-puck asset; the
-  captured layout and data are otherwise unchanged.
+- `screenshots/gallery-contact-sheet.png` — full gallery in five sections, with Android/Web
+  side-by-side comparisons.
+
+The native renderer images use the saved preview fixture and are layout demonstrations, not live-data
+claims. The web profile contains only the 3×1 single-team layout; the other single-team sizes exist in
+the native renderer only. MLB was in its off-season and OpenLigaDB had no fixtures on the capture date,
+so no populated MLB or Soccer game screenshot is included. The Soccer source panel is real provider
+output and shows the ODbL attribution.
 
 ## Package integrity
 
