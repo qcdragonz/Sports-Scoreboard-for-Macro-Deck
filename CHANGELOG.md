@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-07 — GitHub community release (v0.1.0)
+
+Initial community release. The `v0.1.0` GitHub Release was published at
+`2026-12-08T04:24:37Z` for commit `d4dcb8f5f6bcab3c70bfd91e8ef64bddb868f60e`:
+https://github.com/qcdragonz/Sports-Scoreboard-for-Macro-Deck/releases/tag/v0.1.0
+
+- Assets: `Sports-Scoreboard-0.1.0.macroDeckPlugin` and
+  `Sports-Scoreboard-0.1.0-release-bundle.zip` (the package plus `LICENSE`,
+  `THIRD-PARTY-NOTICES.md` and `LICENSES/Apache-2.0.txt`).
+- Package SHA-256: `431d9b8cf10936c6dd12a0892cbacdd03f3631dbca9a8992f41d1fb5a42697a5`.
+- The package remains unsigned. No Macro Deck Store submission or Discord announcement was made.
+
 ## 0.1.0-phase18.4 — 2026-12-07
 
 Published in the public source repository. No formal GitHub Release or version tag has been created;

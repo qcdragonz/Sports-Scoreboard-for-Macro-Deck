@@ -1,12 +1,13 @@
 # Installation
 
 Creator: QcDragonz · https://github.com/qcdragonz · Discord: QcDragonz. This is a community release
-distributed through the public source repository. The package is unsigned; no formal GitHub Release
-has been created and no Macro Deck Store submission has been made.
+distributed through the public source repository and the `v0.1.0` GitHub Release. The package is
+unsigned; no Macro Deck Store submission has been made.
 
 1. Open Macro Deck 3.
 2. Go to **Plugins** and choose the local install action.
-3. Select `release/Sports-Scoreboard-0.1.0.macroDeckPlugin`.
+3. Select the downloaded `Sports-Scoreboard-0.1.0.macroDeckPlugin` from the GitHub release, or the
+   copy in the repository's `release/` directory.
 4. The package is unsigned; tick the unsigned-plugin confirmation.
 5. Confirm and wait for the plugin to become healthy.
 6. Add the **Sports Scoreboard** widget, choose NHL, NBA, MLB or Soccer, and save.

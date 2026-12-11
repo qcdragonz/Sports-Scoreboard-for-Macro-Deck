@@ -10,22 +10,25 @@ inning/minute, score after each event, live refresh, deduplication and paging. T
 type id are unchanged, so existing saved widgets keep working. The artifact declares `linux-x64` and
 `arch-x64` (staged from one `linux-x64` publish) and is installed and healthy in the active Macro Deck
 3.0.4 installation for owner testing. NFL remains intentionally unimplemented. The artifact is
-unsigned and is distributed through the public source repository, not as a signed Store package.**
+unsigned and is distributed through the public source repository and the `v0.1.0` GitHub community
+release, not as a signed Store package.**
 
-**Current release status: Phase 18.4 community release, installed for owner testing. The GitHub
-repository is public and contains the source code, documentation, screenshots and installable package
-at `release/Sports-Scoreboard-0.1.0.macroDeckPlugin`. No formal GitHub Release or version tag has been
-created. The plugin has not been submitted to or approved by the Macro Deck Store, and no Discord
-announcement has been made. The package remains unsigned.**
+**Current release status: `v0.1.0` community release (Phase 18.4 build), installed for owner testing.
+The GitHub repository is public and the `v0.1.0` GitHub Release is published at
+https://github.com/qcdragonz/Sports-Scoreboard-for-Macro-Deck/releases/tag/v0.1.0 with the
+installable package and a release bundle containing the license files. The plugin has not been
+submitted to or approved by the Macro Deck Store, and no Discord announcement has been made. The
+package remains unsigned.**
 
 **Creator:** QcDragonz  
 **GitHub:** https://github.com/qcdragonz  
 **Discord:** QcDragonz
 
 The packaged artifact is unsigned and installs through Macro Deck's normal local-install confirmation.
-Signing is not required for local installation. The installable asset in this repository is
-`release/Sports-Scoreboard-0.1.0.macroDeckPlugin`. The unsigned warning is expected and the plugin stays marked
-unverified. See [Installing the packaged artifact](#installing-the-packaged-artifact).
+Signing is not required for local installation. The installable package in this repository is
+`release/Sports-Scoreboard-0.1.0.macroDeckPlugin`; the same file is attached to the `v0.1.0` GitHub
+Release. The unsigned warning is expected and the plugin stays marked unverified. See
+[Installing the packaged artifact](#installing-the-packaged-artifact).
 
 ## At a glance
 
@@ -58,9 +61,9 @@ unverified. See [Installing the packaged artifact](#installing-the-packaged-arti
 
 Creator identity is QcDragonz (GitHub profile: https://github.com/qcdragonz; Discord: QcDragonz). The
 source repository is public and contains the source, documentation, screenshots and installable
-package. The package is unsigned and no Store publisher registration is claimed; no formal GitHub
-Release or version tag has been created. See
-[Provisional metadata and Store publication blockers](#provisional-metadata-and-store-publication-blockers).
+package. The `v0.1.0` GitHub Release is also published with the package and a release bundle. The
+package is unsigned and no Store publisher registration is claimed. See
+[Provisional metadata and publication warnings](#provisional-metadata-and-publication-warnings).
 
 ## Screenshots
 
@@ -115,8 +118,9 @@ live-data claims. Soccer had no fixtures on the capture date and MLB is in its o
 populated MLB or Soccer game screenshot is presented.
 
 Historical phase sections below refer to development evidence under `artifacts/` in the original working
-copy. That evidence is not part of this handoff repository. The only installable release asset here is
-`release/Sports-Scoreboard-0.1.0.macroDeckPlugin`.
+copy. That evidence is not part of this handoff repository. The installable package in this repository
+is `release/Sports-Scoreboard-0.1.0.macroDeckPlugin`; the `v0.1.0` GitHub Release also provides it as a
+download.
 
 ## NFL / American Football
 
@@ -290,8 +294,9 @@ Normal private installation is supported on Macro Deck 3.0.4 from the packed art
 required for personal use, and the host's integrity verification must not be disabled or patched.
 
 1. Open Macro Deck and go to **Plugins**.
-2. Choose the local install action and select
-   `release/Sports-Scoreboard-0.1.0.macroDeckPlugin`.
+2. Choose the local install action and select the downloaded
+   `Sports-Scoreboard-0.1.0.macroDeckPlugin` (from the GitHub release or the repository's `release/`
+   directory).
 3. The host inspects the package and reports it as **unsigned** with an advisory warning.
 4. Tick the unsigned-plugin confirmation and confirm. The host installs and activates it.
 
@@ -1821,23 +1826,27 @@ Recorded earlier during Phase 2 with the same SDK and CLI, for reference.
 | Project conformance | Passed; 24 passed, 0 failed, 26 skipped |
 | Published-DLL conformance | Passed; 24 passed, 0 failed, 26 skipped |
 
-## Provisional metadata and Store publication blockers
+## Provisional metadata and publication warnings
 
-The current identity is suitable for community distribution from this repository but must not be
-submitted to the Macro Deck Store as-is.
+The current identity is suitable for community distribution from this repository. The items below are
+provisional metadata and validation warnings, not a confirmed checklist of Macro Deck Store
+requirements.
 
-- **Plugin id:** `com.example.hockey-live-scores` uses the reserved `example.com` namespace. Replace it
-  with a reverse-domain id you control before any Store submission.
+- **Plugin id:** `com.example.hockey-live-scores` is the current provisional plugin id. Whether it is
+  suitable for Store publication must be checked against the current official Macro Deck Creator
+  Guidelines.
 - **Publisher:** the creator identity is QcDragonz. No Creator Portal publisher registration is
   claimed. For Store publication, `publisher.name` would need to match the registered Creator Portal
   owner.
 - **Repository:** the source repository is public at
   https://github.com/qcdragonz/Sports-Scoreboard-for-Macro-Deck. The manifest does not yet declare that
-  URL, and no formal GitHub Release or version tag has been created.
+  URL. The `v0.1.0` GitHub community release is published; the package manifest is unchanged.
 - **Icon:** `Assets/icon.svg` is a provisional puck icon, not final plugin branding.
 - **Version:** `0.1.0` is a provisional scaffold version.
 - **Publication validation:** `macrodeck-plugin validate --level Publication` currently reports exactly
-  two errors, for the missing publisher and repository. Development and package validation pass.
+  two errors, for the missing publisher and repository. Development and package validation pass. These
+  are CLI validation findings; they have not been established as formal Macro Deck Store rejection
+  criteria.
 
 Phase 14 re-checked the official signing documentation: Store artifacts are signed server-side by the
 Creator Portal, and plugin authors never hold a signing key. `macrodeck-plugin sign` is only for packages
@@ -1846,9 +1855,9 @@ of which exists for this project. The artifact therefore remains unsigned and no
 
 Before any Store submission, also re-check the current Macro Deck Creator Guidelines, the blocked
 package policy, the minimum SDK version, the allowed Macro Deck package list, signing requirements, and
-per-platform conformance reports. No publisher was registered, no formal GitHub Release or version tag
-has been created, no release automation was configured, and nothing was signed. The public source
-repository contains the package, but no package was published as a formal release asset.
+per-platform conformance reports. No Creator Portal publisher registration is claimed and nothing was
+signed. The package is published as a GitHub community release asset (`v0.1.0`); it has not been
+submitted to the Macro Deck Store.
 
 ## Remaining limitations
 
@@ -1920,8 +1929,8 @@ repository contains the package, but no package was published as a formal releas
 - CLI artifact conformance was blocked in earlier phases by the host `arch-x64` versus manifest
   `linux-x64` mismatch. Phase 13 resolved it with a dual-RID artifact; conformance now passes with
   38 passed, 0 failed and 12 skipped.
-- This is a community release published in the public source repository. The package is not signed or
-  Store-approved, and no formal GitHub Release or version tag has been created.
+- This is a community release published in the public source repository and as the `v0.1.0` GitHub
+  Release. The package is not signed or Store-approved.
 
 ## Scope guardrails
 
@@ -1944,8 +1953,8 @@ Phase 12 deliberately does **not** contain:
   Phase 1 build settings;
 - any installation into the active Macro Deck profile or changes to unrelated profiles/databases.
 
-Store readiness and Store distribution are not claimed. The source repository is public, but no formal
-GitHub Release, version tag or Store submission has been created.
+Store readiness and Store distribution are not claimed. The source repository is public and the
+`v0.1.0` GitHub community release is published, but no Macro Deck Store submission has been made.
 
 ## License
 
